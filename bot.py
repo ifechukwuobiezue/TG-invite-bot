@@ -169,8 +169,8 @@ async def cmd_pay(update: Update, context: ContextTypes.DEFAULT_TYPE):
     caption = (
         "💳 *Payment Details*\n\n"
         "🏦 *Bank:* Kuda Bank\n"
-        "💰 *Account Number:* `3004015285`\n"
-        "👤 *Account Name:* Pradage Ventures\n\n"
+        "💰 *Account Number:* `3004647329`\n"
+        "👤 *Account Name:* Bot account\n\n"
         "After payment kindly send your receipt here.\n\n"
         "_For non-Nigerians, kindly DM @AthenasHub for a different payment method._"
     )
